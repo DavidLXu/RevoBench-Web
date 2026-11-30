@@ -1,0 +1,116 @@
+{
+  "task": "sop_module_repair",
+  "success": true,
+  "steps": 3582,
+  "phase": "final_hold",
+  "events": [
+    {
+      "step": 1,
+      "event": "unscrewed_ccw",
+      "screw_depth_m": 0.019999802112579346,
+      "turns_ccw": 3.368295079977178
+    },
+    {
+      "step": 2,
+      "event": "cover_removed",
+      "cover_pos": [
+        -0.10884101688861847,
+        0.5557509064674377,
+        0.8593910932540894
+      ]
+    },
+    {
+      "step": 3,
+      "event": "modules_swapped",
+      "faulty_pos": [
+        0.010992125608026981,
+        0.508237361907959,
+        0.8437329530715942
+      ],
+      "healthy_pos": [
+        -0.1392952799797058,
+        0.4879586100578308,
+        0.8455705046653748
+      ]
+    },
+    {
+      "step": 4,
+      "event": "reassembled_and_fastened_cw",
+      "screw_depth_m": -0.0,
+      "cover_pos": [
+        -0.10841737687587738,
+        0.5552617311477661,
+        0.8589991331100464
+      ]
+    },
+    {
+      "step": 5,
+      "event": "verified_and_home",
+      "device_pass_led": false
+    }
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; bimanual left steady + right dual-tool (bidirectional thumb-switched electric screwdriver & articulated spring-hinged precision tweezers) + bare-hand cover & index verification",
+  "physical_success": false,
+  "validation": {
+    "success": false,
+    "checks": {
+      "controller_completed": true,
+      "screwdriver_extracted_and_thumb_switched": true,
+      "bimanual_left_hand_steadied_device": true,
+      "step1_screw_unscrewed_ccw": true,
+      "step2_cover_removed_to_rest": true,
+      "step3_tweezers_mechanically_actuated": true,
+      "step3_modules_swapped_cleanly": false,
+      "step4_cover_reinstalled_and_screw_tightened_cw": false,
+      "step5_index_verified_and_led_turned_green": false,
+      "both_tools_returned_and_released": false,
+      "no_hand_table_slam": true
+    },
+    "metrics": {
+      "frames": 3582,
+      "duration_s": 59.7,
+      "sd_max_lift_m": 0.16733723878860474,
+      "max_sd_button_depressed_m": 0.00800000037997961,
+      "max_thumb_button_force_n": 140.14111328125,
+      "max_spindle_ccw_rad_s": 16.787994384765625,
+      "max_spindle_cw_rad_s": 38.74222946166992,
+      "max_screw_unscrew_depth_m": 0.019999999552965164,
+      "max_screw_turns_ccw": 3.440291648672338,
+      "cw_refasten_delta_turns": 4.2283319338066825,
+      "final_screw_depth_m": 0.0,
+      "max_bit_screw_force_n": 145.44850158691406,
+      "max_hand_screw_force_n": 0.0,
+      "max_left_steady_force_n": 40.011043548583984,
+      "cover_max_lift_m": 0.07971906661987305,
+      "min_cover_rest_xy_err_m": 0.024018659642933572,
+      "final_cover_xy_err_m": 0.13458095906522546,
+      "final_cover_z_err_m": 0.01950085163116455,
+      "tw_max_lift_m": 0.18447953462600708,
+      "max_jaw_closure_rad": 0.09285025298595428,
+      "max_jaw_faulty_force_n": 65.63819122314453,
+      "max_jaw_healthy_force_n": 128.80455017089844,
+      "max_hand_module_force_n": 0.0,
+      "faulty_max_lift_m": 0.024156630039215088,
+      "healthy_max_lift_m": 0.015507161617279053,
+      "final_faulty_bin_xy_err_m": 0.16652901112664664,
+      "final_healthy_bay_xy_err_m": 0.16157418705903526,
+      "final_healthy_bay_z_err_m": 0.0070705413818359375,
+      "max_test_button_depressed_m": 0.00800000037997961,
+      "max_index_test_btn_force_n": 6.876894950866699,
+      "led_initially_red": true,
+      "led_finally_green": false,
+      "sd_final_xy_err_m": 0.04110750445626397,
+      "tw_final_xy_err_m": 0.07313098765853862,
+      "max_hand_table_force_n": 0.0,
+      "final_hand_force_n": 0.0,
+      "unique_phases": 79
+    },
+    "errors": [
+      "step3_modules_swapped_cleanly",
+      "step4_cover_reinstalled_and_screw_tightened_cw",
+      "step5_index_verified_and_led_turned_green",
+      "both_tools_returned_and_released"
+    ]
+  }
+}

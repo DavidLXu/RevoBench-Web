@@ -1,0 +1,73 @@
+{
+  "task": "fasten_screw",
+  "success": true,
+  "steps": 1217,
+  "phase": "final_hold",
+  "events": [
+    {
+      "event": "grasp_closed",
+      "forces": {
+        "thumb": 131.04558181762695,
+        "index": 40.438697814941406,
+        "middle": 25.514259338378906,
+        "ring": 27.185649871826172,
+        "little": 199.32165145874023
+      }
+    },
+    {
+      "event": "extracted",
+      "lift_height_m": 0.10496777296066284,
+      "forces": {
+        "thumb": 80.5999984741211,
+        "index": 93.95037651062012,
+        "middle": 18.236791610717773,
+        "ring": 19.417320251464844,
+        "little": 64.11951065063477
+      }
+    },
+    {
+      "event": "drive_finished",
+      "screw_depth_m": -0.024000000208616257,
+      "screw_turns_cw": 3.9696219225814042,
+      "steps_used": 124
+    }
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; free dynamic electric screwdriver with push-to-start clutch; physical blade-to-slot screw driving",
+  "physical_success": true,
+  "validation": {
+    "success": true,
+    "checks": {
+      "controller_completed": true,
+      "real_tool_extraction": true,
+      "opposing_grasp": true,
+      "motor_activated_by_push": true,
+      "tool_mediated_screw_contact": true,
+      "screw_physically_rotated": true,
+      "screw_tightened": true,
+      "no_hand_table_collision": true,
+      "tool_returned_and_released": true
+    },
+    "metrics": {
+      "frames": 1217,
+      "duration_s": 20.283333333333335,
+      "max_lift_m": 0.14574402570724487,
+      "opposing_grasp_frames": 486,
+      "max_thumb_force_n": 139.03182792663574,
+      "max_opposing_force_n": 325.64873695373535,
+      "max_clutch_compression_m": 0.004000000189989805,
+      "max_spindle_vel_rad_s": 13.746639251708984,
+      "max_bit_screw_force_n": 15.713624000549316,
+      "max_hand_screw_force_n": 0.0,
+      "max_hand_table_force_n": 0.0,
+      "screw_initial_depth_m": 0.0,
+      "screw_final_depth_m": -0.02390267886221409,
+      "screw_depth_driven_m": 0.02390267886221409,
+      "screw_turns_cw": 3.9838131109700523,
+      "final_tool_xy_error_m": 0.0032703519929335573,
+      "final_tool_z_error_m": 0.0,
+      "final_finger_force_n": 0.0
+    },
+    "errors": []
+  }
+}

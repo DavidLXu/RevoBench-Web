@@ -36,4 +36,4 @@
 
 `revobench` 留给一组同模型、同运行模式、同测试清单的正式数据，每个初态一行。字段为 `id`、`success`、`seconds`、`tokens`。成功时的秒数和用量累计到首次完整物理验收，包含此前的重试；失败时累计至终止。缺失用量用 null 表示。全部初态保留在分母，只有物理通过且两项成本均可核实、均在预算内的初态计入分子。
 
-`#task-protocols` 读取 `task-protocols.json`。更新该快照时对齐 175 项任务注册中的目标、验收说明、oracle 和物体摆位门控，以及逐任务看板状态。首批十项的组成员、已验收 seed 和实际平移来自开发仓库 `docs/randomization_validation.json`；验收说明和阈值来自 `docs/VALIDATION.md` 与对应的 `metrics.py`。设计中的判据与已登记的脚本分别展示。
+`#task-protocols` 读取 `task-protocols.json`。更新该快照时对齐任务注册中的目标、验收说明、oracle 和物体摆位门控，以及逐任务看板状态。首批十项的组成员、已验收 seed 和实际平移来自开发仓库 `docs/randomization_validation.json`；验收说明和阈值来自 `docs/VALIDATION.md` 与对应的 `metrics.py`。设计中的判据与已登记的脚本分别展示。

@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-11-06",
+  "snapshot_date": "2026-12-01",
   "note": "静态展示快照；静态场景图不计入轨迹或视频。验收状态指物理与数据验收，仿人动作质量另审。",
   "tasks": [
     {
@@ -4606,6 +4606,359 @@
         "Long",
         "Touch"
       ]
+    },
+    {
+      "id": "chopsticks_transfer",
+      "title": "用筷子夹取食物并端碟接应",
+      "status": "accepted",
+      "coordination": "handover_relay",
+      "tactile_mode": "tool_mediated",
+      "dexterity_level": "functional_fingers",
+      "horizon": "long_horizon",
+      "suites": [
+        "Dex",
+        "Tool"
+      ],
+      "description": "右手用筷子从碗中夹起食物，左手抬碟接应，随后将餐碟和筷子放回。",
+      "trajectory_count": 2,
+      "videos": [
+        {
+          "url": "./media/chopsticks_transfer--smooth_001.mp4",
+          "poster": "./media/chopsticks_transfer--smooth_001.jpg",
+          "run_id": "chopsticks_transfer_smooth_001",
+          "kind": "accepted",
+          "label": "验收参考 · 双手并行丝滑版（26.80 s）",
+          "duration_s": 26.8,
+          "sampling": "original_video",
+          "notice": "验收参考 · 双手并行丝滑版（26.80 s） · chopsticks_transfer_smooth_001"
+        },
+        {
+          "url": "./media/chopsticks_transfer--verified_003.mp4",
+          "poster": "./media/chopsticks_transfer--verified_003.jpg",
+          "run_id": "chopsticks_transfer_verified_003",
+          "kind": "accepted",
+          "label": "历史参考 · 初版顺序协同（38.25 s）",
+          "duration_s": 38.25,
+          "sampling": "original_video",
+          "notice": "历史参考 · 初版顺序协同（38.25 s） · chopsticks_transfer_verified_003"
+        }
+      ],
+      "video_pending_reason": "",
+      "reports": [
+        {
+          "label": "chopsticks_transfer_smooth_001 · 物理验收",
+          "url": "./evidence/chopsticks_transfer/smooth_001_physical.json"
+        },
+        {
+          "label": "chopsticks_transfer_smooth_001 · 数据验收",
+          "url": "./evidence/chopsticks_transfer/smooth_001_validation.json"
+        },
+        {
+          "label": "chopsticks_transfer_verified_003 · 物理验收",
+          "url": "./evidence/chopsticks_transfer/verified_003_physical.json"
+        },
+        {
+          "label": "chopsticks_transfer_verified_003 · 数据验收",
+          "url": "./evidence/chopsticks_transfer/verified_003_validation.json"
+        }
+      ]
+    },
+    {
+      "id": "cube_reorient",
+      "title": "右手灵巧手内魔方还原",
+      "status": "in_progress",
+      "coordination": "unimanual",
+      "tactile_mode": "slip_force_control",
+      "dexterity_level": "in_hand_extrinsic",
+      "horizon": "long_horizon",
+      "suites": [
+        "Dex",
+        "Long"
+      ],
+      "description": "右手承托三阶魔方，在掌内换向并转动各层。完整还原与多模态录制仍待验证。",
+      "trajectory_count": 0,
+      "videos": [],
+      "video_pending_reason": "正在进行 Isaac Sim 闭环还原试点验证，首条完整还原录像待生成。"
+    },
+    {
+      "id": "dj_turntable",
+      "title": "双手 DJ 打碟",
+      "status": "accepted",
+      "coordination": "parallel_async",
+      "tactile_mode": "slip_force_control",
+      "dexterity_level": "functional_fingers",
+      "horizon": "sequential",
+      "suites": [
+        "Coord",
+        "Dex"
+      ],
+      "description": "左手刹停、搓动和倒转唱片，右手同步操作推子、旋钮和打击垫。",
+      "trajectory_count": 1,
+      "videos": [
+        {
+          "url": "./media/dj_turntable--verified_003.mp4",
+          "poster": "./media/dj_turntable--verified_003.jpg",
+          "run_id": "dj_turntable_verified_003",
+          "kind": "accepted",
+          "label": "验收参考 · 完整 14 路多模态录制（23.1 s）",
+          "duration_s": 23.116667,
+          "sampling": "original_video",
+          "notice": "验收参考 · 完整 14 路多模态录制（23.1 s） · dj_turntable_verified_003"
+        }
+      ],
+      "video_pending_reason": "",
+      "reports": [
+        {
+          "label": "dj_turntable_verified_003 · 物理验收",
+          "url": "./evidence/dj_turntable/verified_003_physical.json"
+        },
+        {
+          "label": "dj_turntable_verified_003 · 数据验收",
+          "url": "./evidence/dj_turntable/verified_003_validation.json"
+        }
+      ]
+    },
+    {
+      "id": "fasten_screw",
+      "title": "电动螺丝刀打螺丝",
+      "status": "accepted",
+      "coordination": "unimanual",
+      "tactile_mode": "tool_mediated",
+      "dexterity_level": "functional_fingers",
+      "horizon": "sequential",
+      "suites": [
+        "Tool",
+        "Dex"
+      ],
+      "description": "右手抓起电动螺丝刀，对准螺槽，按下开关将螺丝拧入，再放回工具。",
+      "trajectory_count": 2,
+      "videos": [
+        {
+          "url": "./media/fasten_screw--thumb_001.mp4",
+          "poster": "./media/fasten_screw--thumb_001.jpg",
+          "run_id": "fasten_screw_thumb_001",
+          "kind": "accepted",
+          "label": "验收参考 · 顶部拇指开关版（24.7 s）",
+          "duration_s": 24.7,
+          "sampling": "original_video",
+          "notice": "验收参考 · 顶部拇指开关版（24.7 s） · fasten_screw_thumb_001"
+        },
+        {
+          "url": "./media/fasten_screw--verified_001.mp4",
+          "poster": "./media/fasten_screw--verified_001.jpg",
+          "run_id": "fasten_screw_verified_001",
+          "kind": "accepted",
+          "label": "v1 历史参考 · 下压自启版（20.3 s）",
+          "duration_s": 20.283333,
+          "sampling": "original_video",
+          "notice": "v1 历史参考 · 下压自启版（20.3 s） · fasten_screw_verified_001"
+        }
+      ],
+      "video_pending_reason": "",
+      "reports": [
+        {
+          "label": "fasten_screw_thumb_001 · 物理验收",
+          "url": "./evidence/fasten_screw/thumb_001_physical.json"
+        },
+        {
+          "label": "fasten_screw_thumb_001 · 数据验收",
+          "url": "./evidence/fasten_screw/thumb_001_validation.json"
+        },
+        {
+          "label": "fasten_screw_verified_001 · 物理验收",
+          "url": "./evidence/fasten_screw/verified_001_physical.json"
+        },
+        {
+          "label": "fasten_screw_verified_001 · 数据验收",
+          "url": "./evidence/fasten_screw/verified_001_validation.json"
+        }
+      ]
+    },
+    {
+      "id": "pull_jenga_block",
+      "title": "触觉试探抽叠叠乐",
+      "status": "in_progress",
+      "coordination": "handover_relay",
+      "tactile_mode": "occluded_exploration",
+      "dexterity_level": "functional_fingers",
+      "horizon": "sequential",
+      "suites": [
+        "Touch",
+        "Coord"
+      ],
+      "description": "pull_jenga_verified_003 完成触探、抽块和置顶，塔体稳定性超过允许偏差。",
+      "trajectory_count": 0,
+      "videos": [
+        {
+          "url": "./media/pull_jenga_block--pull_jenga_verified_003.mp4",
+          "poster": "./media/pull_jenga_block--pull_jenga_verified_003.jpg",
+          "kind": "diagnostic",
+          "run_id": "pull_jenga_verified_003",
+          "label": "诊断回放 · 塔体稳定性未通过",
+          "duration_s": 28.6,
+          "sampling": "original_video",
+          "notice": "诊断回放 · 塔体稳定性未通过 · pull_jenga_verified_003"
+        }
+      ],
+      "video_pending_reason": "",
+      "reports": [
+        {
+          "label": "pull_jenga_verified_003 物理报告",
+          "url": "./evidence/pull_jenga_block/pull_jenga_verified_003_physical.json"
+        }
+      ]
+    },
+    {
+      "id": "sop_control_box_assembly",
+      "title": "小型电控盒装配与检验工序",
+      "status": "in_progress",
+      "coordination": "stabilize_and_act",
+      "tactile_mode": "tool_mediated",
+      "dexterity_level": "functional_fingers",
+      "horizon": "long_horizon",
+      "suites": [
+        "Long",
+        "Tool"
+      ],
+      "description": "已实现装入电源模块、合盖锁螺丝、通电检测和搬入合格托盘的规划与评分入口。",
+      "trajectory_count": 0,
+      "videos": [],
+      "video_pending_reason": "尚未找到可核对运行编号的装配回放。"
+    },
+    {
+      "id": "sop_lab_pipetting",
+      "title": "实验室移液前处理 SOP",
+      "status": "in_progress",
+      "coordination": "stabilize_and_act",
+      "tactile_mode": "tool_mediated",
+      "dexterity_level": "functional_fingers",
+      "horizon": "long_horizon",
+      "suites": [
+        "Tool",
+        "Long"
+      ],
+      "description": "已实现开盖、吸液、分液、旋盖和入架流程。已有仿真探测日志，完整工序待验。",
+      "trajectory_count": 0,
+      "videos": [],
+      "video_pending_reason": "已核对的探测记录仅含日志与光学几何文件，尚无可发布回放。"
+    },
+    {
+      "id": "sop_module_repair",
+      "title": "拆换装测故障模块维修工序（双工具）",
+      "status": "in_progress",
+      "coordination": "dual_tool",
+      "tactile_mode": "tool_mediated",
+      "dexterity_level": "functional_fingers",
+      "horizon": "long_horizon",
+      "suites": [
+        "Tool",
+        "Long"
+      ],
+      "description": "probe_007 通过拆螺丝、移开上盖和镊子动作判据，模块换装、重新装盖和通电复测未通过。",
+      "trajectory_count": 0,
+      "videos": [],
+      "video_pending_reason": "probe_007 保存了物理报告和数值轨迹，未保存相机录像。",
+      "reports": [
+        {
+          "label": "probe_007 物理报告",
+          "url": "./evidence/sop_module_repair/probe_007_physical.json"
+        }
+      ]
+    },
+    {
+      "id": "sop_qc_packaging",
+      "title": "成品配齐扫码盖章封盒质检打包",
+      "status": "in_progress",
+      "coordination": "dual_tool",
+      "tactile_mode": "tool_mediated",
+      "dexterity_level": "functional_fingers",
+      "horizon": "long_horizon",
+      "suites": [
+        "Tool",
+        "Long"
+      ],
+      "description": "probe_p10 通过手册入盒和扫码判据，产品就位、盖章、合盖和搬运未通过。",
+      "trajectory_count": 0,
+      "videos": [],
+      "video_pending_reason": "probe_p10 保存了物理报告和数值轨迹，未保存相机录像。",
+      "reports": [
+        {
+          "label": "probe_p10 物理报告",
+          "url": "./evidence/sop_qc_packaging/probe_p10_physical.json"
+        }
+      ]
+    },
+    {
+      "id": "type_text",
+      "title": "机械键盘打字",
+      "status": "in_progress",
+      "coordination": "parallel_async",
+      "tactile_mode": "slip_force_control",
+      "dexterity_level": "functional_fingers",
+      "horizon": "sequential",
+      "suites": [
+        "Dex",
+        "Coord"
+      ],
+      "description": "Isaac 键盘、显示器、逐键行程评分及 Agent 接口已验证。逐键加载正确提交默认短语；机器人试敲出现误键，尚无成功轨迹。",
+      "trajectory_count": 0,
+      "videos": [
+        {
+          "url": "./media/type_text--offline01.mp4",
+          "poster": "./media/type_text--offline01.jpg",
+          "run_id": "offline01",
+          "kind": "diagnostic",
+          "label": "离线 Agent 实际试敲 · 失败",
+          "duration_s": 8.1,
+          "sampling": "original_video",
+          "notice": "离线 Agent 实际试敲 · 失败 · offline01"
+        },
+        {
+          "url": "./media/type_text--switch_load_002.mp4",
+          "poster": "./media/type_text--switch_load_002.jpg",
+          "run_id": "switch_load_002",
+          "kind": "diagnostic",
+          "label": "逐键加载诊断 · 屏幕回显",
+          "duration_s": 2.666667,
+          "sampling": "original_video",
+          "notice": "逐键加载诊断 · 屏幕回显 · switch_load_002"
+        }
+      ],
+      "video_pending_reason": ""
+    },
+    {
+      "id": "wooden_labyrinth",
+      "title": "双手端持木质滚珠迷宫",
+      "status": "in_progress",
+      "coordination": "closed_chain",
+      "tactile_mode": "slip_force_control",
+      "dexterity_level": "functional_fingers",
+      "horizon": "sequential",
+      "suites": [
+        "Coord",
+        "Touch"
+      ],
+      "description": "probe_v31 中双手端起迷宫，钢珠避开陷阱并停在终点，迷宫放回桌面。该回合通过物理判据，完整多模态数据待验。",
+      "trajectory_count": 0,
+      "videos": [
+        {
+          "url": "./media/wooden_labyrinth--probe_v31.mp4",
+          "poster": "./media/wooden_labyrinth--probe_v31.jpg",
+          "kind": "development",
+          "run_id": "probe_v31",
+          "label": "开发回放 · 物理通过，数据待验",
+          "duration_s": 34.966667,
+          "sampling": "original_video",
+          "notice": "开发回放 · 物理通过，数据待验 · probe_v31"
+        }
+      ],
+      "video_pending_reason": "",
+      "reports": [
+        {
+          "label": "probe_v31 物理报告",
+          "url": "./evidence/wooden_labyrinth/probe_v31_physical.json"
+        }
+      ]
     }
   ],
   "source_repository": "https://github.com/BrainCoTech/RevoBench",
@@ -4641,46 +4994,46 @@
     "Coord": {
       "title": "Revo-Coord · 双臂力学协同榜",
       "question": "策略能否协调双臂 56 自由度完成主辅固定、闭链共持搬运与跨手安全交接，避免内力挤压与碰撞？",
-      "total_tasks": 68,
-      "primary_tasks": 45,
-      "accepted": 7,
-      "in_progress": 4,
+      "total_tasks": 72,
+      "primary_tasks": 47,
+      "accepted": 8,
+      "in_progress": 7,
       "not_started": 57
     },
     "Dex": {
       "title": "Revo-Dex · 五指灵巧与手内/外源操作榜",
       "question": "相比二指平行夹爪，五指灵巧手能否利用功能分指、手内换向与桌沿/重力外源支点完成高自由度操作？",
-      "total_tasks": 54,
-      "primary_tasks": 33,
-      "accepted": 8,
-      "in_progress": 5,
+      "total_tasks": 59,
+      "primary_tasks": 36,
+      "accepted": 11,
+      "in_progress": 7,
       "not_started": 41
     },
     "Touch": {
       "title": "Revo-Touch · 多模态触觉必选榜",
       "question": "在视觉自遮挡、紧公差配合与临界滑移/力控约束下，902 通道掌指 MT 压阻与十指光学深度/Marker/6D 力矩能带来多少闭环增益？",
-      "total_tasks": 75,
-      "primary_tasks": 24,
+      "total_tasks": 77,
+      "primary_tasks": 25,
       "accepted": 14,
-      "in_progress": 1,
+      "in_progress": 3,
       "not_started": 60
     },
     "Tool": {
       "title": "Revo-Tool · 工具物理与间接接触榜",
       "question": "策略能否稳定握持单/双工具，并通过工具杠杆与柄部传导力感知完成表面跟踪、撬动、舀取与敲击？",
-      "total_tasks": 47,
-      "primary_tasks": 38,
-      "accepted": 3,
-      "in_progress": 0,
+      "total_tasks": 53,
+      "primary_tasks": 42,
+      "accepted": 5,
+      "in_progress": 4,
       "not_started": 44
     },
     "Long": {
       "title": "Revo-Long · 长程组合与顺序规划榜",
       "question": "在存在物理先后依赖、遮挡拆解与多物体归类套叠的长时序任务中，策略能否稳定衔接多阶段并安全回位？",
-      "total_tasks": 42,
-      "primary_tasks": 32,
+      "total_tasks": 47,
+      "primary_tasks": 33,
       "accepted": 3,
-      "in_progress": 1,
+      "in_progress": 6,
       "not_started": 38
     }
   },

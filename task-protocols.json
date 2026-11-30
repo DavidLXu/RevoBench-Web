@@ -33,6 +33,20 @@
   "seed": null
  },
  {
+  "id": "chopsticks_transfer",
+  "title": "用筷子夹取食物并端碟接应",
+  "status": "accepted",
+  "goal": "Pick up the two chopsticks from the rest with the right hand (fist around one, thumb lifting the other), lift the porcelain pedestal tasting dish by its stem with the left hand to receive the food, pinch the sushi piece out of the ceramic bowl with the chopsticks, place it gently into the lifted dish, set the dish back on the table, return the chopsticks to the rest, and return both hands to the home pose.",
+  "criteria": [],
+  "oracle": "revobench.tasks.chopsticks_transfer.metrics:evaluate_chopsticks_transfer",
+  "gate": true,
+  "range": [
+   -0.015,
+   0.015
+  ],
+  "seed": null
+ },
+ {
   "id": "coffee_handle_turn",
   "title": "旋转咖啡机手柄",
   "status": "accepted",
@@ -41,6 +55,20 @@
   "oracle": "revobench.tasks.coffee_handle_turn.metrics:evaluate",
   "gate": false,
   "range": null,
+  "seed": null
+ },
+ {
+  "id": "cube_reorient",
+  "title": "右手灵巧手内魔方还原",
+  "status": "in_progress",
+  "goal": "Hold the scrambled 3x3x3 Rubik's cube in RevoTron's outstretched right hand (palm facing upward above the table) and perform continuous in-hand reorientation (FLIP) and top-layer rotation (TURN) primitives with the five right-hand fingers until all six faces of the cube are physically solved without dropping it.",
+  "criteria": [],
+  "oracle": "revobench.tasks.cube_reorient.metrics:evaluate",
+  "gate": true,
+  "range": [
+   -0.001,
+   0.001
+  ],
   "seed": null
  },
  {
@@ -572,6 +600,31 @@
   "oracle": null,
   "gate": false,
   "range": null,
+  "seed": null
+ },
+ {
+  "id": "dj_turntable",
+  "title": "双手 DJ 打碟",
+  "status": "accepted",
+  "goal": "Play a short DJ set: with the left hand brake, scratch and backspin the vinyl record by fingertip friction; with the right hand ride the channel fader, chop the crossfader, turn both EQ knobs and tap all four performance pads.",
+  "criteria": [],
+  "oracle": "revobench.tasks.dj_turntable.metrics:evaluate",
+  "gate": false,
+  "range": null,
+  "seed": null
+ },
+ {
+  "id": "fasten_screw",
+  "title": "电动螺丝刀打螺丝",
+  "status": "accepted",
+  "goal": "Pick up the electric screwdriver from its stand with the right hand, align the bit on the workpiece screw, press the top power switch with the right thumb to drive the screw tight, release the switch, and return the screwdriver to its stand.",
+  "criteria": [],
+  "oracle": "revobench.tasks.fasten_screw.metrics:evaluate_fasten_screw",
+  "gate": true,
+  "range": [
+   -0.015,
+   0.015
+  ],
   "seed": null
  },
  {
@@ -2436,6 +2489,20 @@
   "seed": null
  },
  {
+  "id": "pull_jenga_block",
+  "title": "触觉试探抽叠叠乐",
+  "status": "in_progress",
+  "goal": "Probe candidate blocks in the Jenga tower with the right index fingertip to identify the loosest block by tactile resistance, push it out from the right side, extract it smoothly with the left hand from the left side, and stack it squarely on top of the tower without toppling the tower.",
+  "criteria": [],
+  "oracle": "revobench.tasks.pull_jenga_block.metrics:evaluate_pull_jenga_block",
+  "gate": true,
+  "range": [
+   -0.015,
+   0.015
+  ],
+  "seed": null
+ },
+ {
   "id": "rotate_knob",
   "title": "旋转旋钮",
   "status": "accepted",
@@ -2504,6 +2571,62 @@
   "seed": null
  },
  {
+  "id": "sop_control_box_assembly",
+  "title": "小型电控盒装配与检验工序",
+  "status": "in_progress",
+  "goal": "Stabilize the control box housing while inserting the PCB power module into the internal bay and seating the top cover; then pick up the electric screwdriver from its stand, engage the protruding screw, press the top power switch with the right thumb to fasten the screw flush, return the screwdriver to the stand, press the yellow power test button with the right index finger until the status LED turns green, and bimanually carry the finished control box into the green PASS tray before returning home.",
+  "criteria": [],
+  "oracle": "revobench.tasks.sop_control_box_assembly.metrics:evaluate_sop_control_box_assembly",
+  "gate": true,
+  "range": [
+   -0.012,
+   0.012
+  ],
+  "seed": null
+ },
+ {
+  "id": "sop_lab_pipetting",
+  "title": "实验室移液前处理 SOP",
+  "status": "in_progress",
+  "goal": "Steady the sample tube with the left hand while unscrewing and setting aside the cap with a right-hand tripod pinch; pick up the micropipette from its stand, press and release the top thumb plunger to aspirate cobalt-blue reagent from the left vial, transfer and press the plunger to dispense into the open sample tube, dock the micropipette back on its stand, re-seat and twist the cap tight, and archive the filled sample tube into the highlighted rack slot before returning home.",
+  "criteria": [],
+  "oracle": "revobench.tasks.sop_lab_pipetting.metrics:evaluate_sop_lab_pipetting",
+  "gate": true,
+  "range": [
+   -0.012,
+   0.012
+  ],
+  "seed": null
+ },
+ {
+  "id": "sop_module_repair",
+  "title": "拆换装测故障模块维修工序（双工具）",
+  "status": "in_progress",
+  "goal": "Steady the diagnostic device with the left hand while using the right hand and electric screwdriver (CCW via top thumb switch) to unscrew the captive fastener, remove the protective cover to the blue Cover Rest slot, switch to the spring-hinged precision tweezers in a three-finger tripod grasp to extract the red faulty module into the red Faulty Bin and insert the green healthy module into the device bay, reinstall the cover and fasten the screw tight (CW) with the electric screwdriver, and press the blue verification test button with the extended right index finger until the status LED switches from red fault to green pass before returning both hands home.",
+  "criteria": [],
+  "oracle": "revobench.tasks.sop_module_repair.metrics:evaluate_sop_module_repair",
+  "gate": true,
+  "range": [
+   -0.015,
+   0.015
+  ],
+  "seed": null
+ },
+ {
+  "id": "sop_qc_packaging",
+  "title": "成品配齐扫码盖章封盒质检打包",
+  "status": "in_progress",
+  "goal": "Pack the barcode product and QC manual card from the left staging zone into the open hinged box while steadying it, pick up the pistol-grip barcode scanner from the right dock and pull its trigger with the index finger to scan the boxed product barcode, return the scanner, pick up the spring-plunger QC stamp to stamp PASS on the QC card inside the box, return the stamp, fold and press-seal the hinged box lid closed, then carry the closed box bimanually onto the front-right dispatch zone and return both arms home.",
+  "criteria": [],
+  "oracle": "revobench.tasks.sop_qc_packaging.metrics:evaluate_sop_qc_packaging",
+  "gate": true,
+  "range": [
+   -0.012,
+   0.012
+  ],
+  "seed": null
+ },
+ {
   "id": "stack_blocks",
   "title": "叠放方块和圆柱",
   "status": "accepted",
@@ -2537,5 +2660,30 @@
    0.236,
    9.009
   ]
+ },
+ {
+  "id": "type_text",
+  "title": "机械键盘打字",
+  "status": "in_progress",
+  "goal": "Type 'start revobench' on the keyboard, then press Enter.",
+  "criteria": [],
+  "oracle": "revobench.tasks.type_text.metrics:evaluate",
+  "gate": false,
+  "range": null,
+  "seed": null
+ },
+ {
+  "id": "wooden_labyrinth",
+  "title": "双手端持木质滚珠迷宫",
+  "status": "in_progress",
+  "goal": "Cradle the wooden labyrinth board with both hands from its side grip wings, lift it smoothly off the table, gently tilt it in real-time closed loop to roll the steel marble past all four trap holes into the recessed brass goal cup, then level the board, set it down safely on the table, and withdraw both hands.",
+  "criteria": [],
+  "oracle": "revobench.tasks.wooden_labyrinth.metrics:evaluate",
+  "gate": true,
+  "range": [
+   -0.01,
+   0.01
+  ],
+  "seed": null
  }
 ]

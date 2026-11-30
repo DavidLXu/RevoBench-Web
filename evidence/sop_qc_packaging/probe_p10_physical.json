@@ -1,0 +1,122 @@
+{
+  "task": "sop_qc_packaging",
+  "success": true,
+  "steps": 2216,
+  "phase": "final_hold",
+  "events": [
+    {
+      "event": "product_packed",
+      "product_pos": [
+        -0.097234345972538,
+        0.4804793894290924,
+        0.8685004115104675
+      ],
+      "box_pos": [
+        -0.03462710976600647,
+        0.4487246870994568,
+        0.8225001096725464
+      ]
+    },
+    {
+      "event": "manual_card_packed",
+      "card_pos": [
+        0.02124451845884323,
+        0.4529396891593933,
+        0.8345000743865967
+      ],
+      "box_pos": [
+        -0.023262960836291313,
+        0.4644041061401367,
+        0.8225001096725464
+      ]
+    },
+    {
+      "event": "barcode_scanned",
+      "trigger_pull_m": 0.0071657276712358,
+      "confirmed": true
+    },
+    {
+      "event": "qc_stamped",
+      "plunger_compression_m": 0.005766389425843954,
+      "stamped": false
+    },
+    {
+      "event": "lid_closed",
+      "lid_angle_rad": -0.6778358817100525
+    },
+    {
+      "event": "dispatched_and_home",
+      "box_pos": [
+        -0.03538748249411583,
+        0.47411996126174927,
+        0.8225001692771912
+      ],
+      "dispatch_xy_err_m": 0.224729038148446
+    }
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; bimanual multi-step SOP (kit & pack product + QC manual card, pistol-grip barcode scanner with index-finger trigger pull, spring-plunger QC stamp with PASS seal, hinged lid close & press-seal, bimanual dispatch transfer & home return)",
+  "physical_success": false,
+  "validation": {
+    "success": false,
+    "checks": {
+      "controller_completed": true,
+      "product_packed_in_bay": false,
+      "manual_card_packed_in_bay": true,
+      "scanner_pistol_grasp_and_extract": true,
+      "index_trigger_pull_and_barcode_scan": true,
+      "scanner_returned_and_released": false,
+      "stamp_grasp_and_extract": true,
+      "qc_stamp_pressed_and_pass_marked": false,
+      "stamp_returned_and_released": false,
+      "hinged_lid_closed_physically": false,
+      "bimanual_box_carry_to_dispatch": false,
+      "released_and_returned_home": false,
+      "no_hand_table_slam": false
+    },
+    "metrics": {
+      "frames": 2216,
+      "duration_s": 36.93333333333333,
+      "product_lift_m": 0.13835006952285767,
+      "product_bay_xy_err_m": 0.026368516839418772,
+      "product_bay_z_m": 0.046003455919145474,
+      "card_lift_m": 0.13240057229995728,
+      "card_bay_xy_err_m": 0.008493633840444879,
+      "card_bay_z_m": 0.012000144101845777,
+      "scanner_lift_m": 0.12110859155654907,
+      "scanner_grasp_frames": 395,
+      "max_trigger_pull_m": 0.010999999940395355,
+      "max_index_trigger_force_n": 5.509180068969727,
+      "scan_aim_hit_frames": 111,
+      "barcode_scanned": true,
+      "scanner_return_xy_err_m": 0.014412693742164927,
+      "scanner_return_z_err_m": 0.057248830795288086,
+      "stamp_lift_m": 0.14964443445205688,
+      "stamp_grasp_frames": 329,
+      "max_plunger_compression_m": 0.008293229155242443,
+      "max_stamp_card_force_n": 0.0,
+      "qc_stamped": false,
+      "stamp_return_xy_err_m": 0.1365193669653069,
+      "stamp_return_z_err_m": 0.013024687767028809,
+      "lid_init_rad": -1.7799999713897705,
+      "lid_final_rad": -0.6156650900840759,
+      "max_right_lid_force_n": 146.06048583984375,
+      "box_carry_lift_m": 0.03437662124633789,
+      "bimanual_carry_frames": 0,
+      "final_dispatch_xy_err_m": 0.224729038148446,
+      "final_hand_force_n": 2.541489601135254,
+      "home_joint_err_rad": 0.0009279913938371465,
+      "max_hand_table_force_n": 27.658649444580078
+    },
+    "errors": [
+      "product_packed_in_bay",
+      "scanner_returned_and_released",
+      "qc_stamp_pressed_and_pass_marked",
+      "stamp_returned_and_released",
+      "hinged_lid_closed_physically",
+      "bimanual_box_carry_to_dispatch",
+      "released_and_returned_home",
+      "no_hand_table_slam"
+    ]
+  }
+}

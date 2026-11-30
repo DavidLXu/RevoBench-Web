@@ -101,9 +101,9 @@
         field('评分脚本', '尚未登记可执行的物理评分入口。');
       }
       field('物体摆位', task.gate
-        ? '仅在 reset 时整组平移，X、Y 各自均匀采样 ' + (100 * task.range[0]) + ' 至 ' + (100 * task.range[1]) + ' cm。已验收随机实例的 seed 为 ' + task.seed + '。'
+        ? '仅在 reset 时整组平移，X、Y 各自均匀采样 ' + (100 * task.range[0]) + ' 至 ' + (100 * task.range[1]) + ' cm。' + (task.seed == null ? '随机成功实例待登记。' : '已验收随机实例的 seed 为 ' + task.seed + '。')
         : '尚未启用经过可达性与碰撞检查的物体摆位随机化。');
-      if (task.gate) {
+      if (task.gate && task.offsetMm && task.group) {
         field('已验证的摆放实例', task.group.join('、') + ' 共同移动。实际偏移 X = ' + task.offsetMm[0] + ' mm，Y = ' + task.offsetMm[1] + ' mm。');
       }
       byId('protocol-detail').replaceChildren(dl);

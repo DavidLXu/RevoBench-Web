@@ -1,0 +1,120 @@
+{
+  "physical_success": true,
+  "validation": {
+    "physical_trace_samples": 2096,
+    "duration_s": 34.933,
+    "completed_final_phase": "return_home",
+    "tilt_steer_samples": 1080,
+    "goal_settle_samples": 64,
+    "max_lift_m": 0.09038418531417847,
+    "airborne_min_lift_m": 0.08836275339126587,
+    "max_tilt_deg": 1.8080680100452122,
+    "min_marble_local_z_m": 0.02869892394333046,
+    "marble_fell_in_hole": false,
+    "min_marble_goal_dist_m": 0.0015017273610331116,
+    "max_goal_hold_steps": 600,
+    "final_marble_goal_dist_m": 0.004478751576369375,
+    "final_marble_speed_m_s": 0.007256136480565552,
+    "final_board_xy_error_m": 0.006610262762506935,
+    "final_board_height_error_m": -5.960464477539063e-08,
+    "final_board_speed_m_s": 1.2679017353256194e-07,
+    "final_hand_contact_force_sum_N": 0.0,
+    "max_marble_hand_force_N": 0.0,
+    "max_table_hand_force_N": 0.0,
+    "bilateral_support_ok": true,
+    "contacts": {
+      "left": {
+        "thumb": {
+          "mean_force_N": 1.6062564342110246,
+          "contact_fraction": 1.0
+        },
+        "index": {
+          "mean_force_N": 2.161596362899851,
+          "contact_fraction": 1.0
+        },
+        "middle": {
+          "mean_force_N": 1.0547523672933932,
+          "contact_fraction": 1.0
+        },
+        "ring": {
+          "mean_force_N": 0.5047725297786572,
+          "contact_fraction": 1.0
+        },
+        "little": {
+          "mean_force_N": 0.18629546073713787,
+          "contact_fraction": 1.0
+        }
+      },
+      "right": {
+        "thumb": {
+          "mean_force_N": 1.1436879926809558,
+          "contact_fraction": 1.0
+        },
+        "index": {
+          "mean_force_N": 0.6774814095762041,
+          "contact_fraction": 1.0
+        },
+        "middle": {
+          "mean_force_N": 1.211142788109956,
+          "contact_fraction": 1.0
+        },
+        "ring": {
+          "mean_force_N": 0.8853827975414418,
+          "contact_fraction": 1.0
+        },
+        "little": {
+          "mean_force_N": 0.802481666152124,
+          "contact_fraction": 1.0
+        }
+      }
+    },
+    "elbow_range_deg": {
+      "L": [
+        -107.97318085250316,
+        -94.538034830548
+      ],
+      "R": [
+        -108.06329153822314,
+        -94.538034830548
+      ]
+    },
+    "smoothness_arm_cmd": {
+      "max_vel_rad_s": 1.6143643856048584,
+      "max_acc_rad_s2": 10.817885398864746,
+      "p99_acc_rad_s2": 2.184659242630003,
+      "max_jerk_rad_s3": 657.9952239990234,
+      "p99_jerk_rad_s3": 45.342679023742335
+    },
+    "smoothness_arm_meas": {
+      "max_vel_rad_s": 1.6034674644470215,
+      "max_acc_rad_s2": 3.4087657928466797,
+      "p99_acc_rad_s2": 1.837871074676512,
+      "max_jerk_rad_s3": 252.13623046875,
+      "p99_jerk_rad_s3": 24.30634975433331
+    },
+    "smoothness_wrist_cmd": {
+      "max_vel_rad_s": 1.6143643856048584,
+      "max_acc_rad_s2": 5.294036865234375,
+      "p99_acc_rad_s2": 2.517288029193865,
+      "max_jerk_rad_s3": 316.44487380981445,
+      "p99_jerk_rad_s3": 64.3436622619629
+    },
+    "smoothness_wrist_meas": {
+      "max_vel_rad_s": 1.6034674644470215,
+      "max_acc_rad_s2": 2.869105339050293,
+      "p99_acc_rad_s2": 2.1077442169189364,
+      "max_jerk_rad_s3": 252.13623046875,
+      "p99_jerk_rad_s3": 28.39776992797853
+    },
+    "success": true
+  },
+  "controller_completed": true,
+  "control_hz": 60,
+  "physics_hz": 480,
+  "physical_trace_timing": "after corresponding action",
+  "task_physics": {
+    "board_free": true,
+    "marble_free": true,
+    "gain_changes": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "task": "fasten_screw",
+  "success": true,
+  "steps": 1482,
+  "phase": "final_hold",
+  "events": [
+    {
+      "event": "grasp_closed",
+      "forces": {
+        "thumb": 118.401611328125,
+        "index": 33.83710479736328,
+        "middle": 22.820232391357422,
+        "ring": 26.351715087890625,
+        "little": 184.37515449523926
+      }
+    },
+    {
+      "event": "extracted",
+      "lift_height_m": 0.10662859678268433,
+      "forces": {
+        "thumb": 37.80970764160156,
+        "index": 28.07124900817871,
+        "middle": 19.541099548339844,
+        "ring": 19.122583389282227,
+        "little": 32.07010269165039
+      }
+    },
+    {
+      "event": "switch_pressed",
+      "button_depressed_m": 0.00800000037997961
+    },
+    {
+      "event": "drive_finished",
+      "screw_depth_m": -0.024000000208616257,
+      "screw_turns_cw": 3.9473574553369883,
+      "steps_used": 108
+    }
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; free dynamic electric screwdriver with thumb-actuated top power switch; physical blade-to-slot screw driving",
+  "physical_success": true,
+  "validation": {
+    "success": true,
+    "checks": {
+      "controller_completed": true,
+      "real_tool_extraction": true,
+      "opposing_grasp": true,
+      "thumb_pressed_top_switch": true,
+      "switch_released_after_drive": true,
+      "tool_mediated_screw_contact": true,
+      "screw_physically_rotated": true,
+      "screw_tightened": true,
+      "no_hand_table_collision": true,
+      "tool_returned_and_released": true
+    },
+    "metrics": {
+      "frames": 1482,
+      "duration_s": 24.7,
+      "max_lift_m": 0.1389041543006897,
+      "opposing_grasp_frames": 453,
+      "max_thumb_force_n": 140.8420009613037,
+      "max_opposing_force_n": 326.64710998535156,
+      "max_button_depressed_m": 0.00800000037997961,
+      "max_thumb_button_force_n": 28.369680404663086,
+      "final_button_depressed_m": 0.0005317831528373063,
+      "max_spindle_vel_rad_s": 13.382608413696289,
+      "max_bit_screw_force_n": 30.464012145996094,
+      "max_hand_screw_force_n": 0.0,
+      "max_hand_table_force_n": 0.0,
+      "screw_initial_depth_m": 0.0,
+      "screw_final_depth_m": -0.02394113503396511,
+      "screw_depth_driven_m": 0.02394113503396511,
+      "screw_turns_cw": 3.9902222343930913,
+      "final_tool_xy_error_m": 0.0014425932043001873,
+      "final_tool_z_error_m": 6.079673767089844e-06,
+      "final_finger_force_n": 0.0
+    },
+    "errors": []
+  }
+}

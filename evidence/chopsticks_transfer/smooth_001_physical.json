@@ -1,0 +1,56 @@
+{
+  "task": "chopsticks_transfer",
+  "success": true,
+  "steps": 1608,
+  "phase": "home_hold",
+  "events": [
+    "chopsticks_lifted",
+    "dish_lifted",
+    "sushi_pinched",
+    "midair_catch",
+    "dish_returned",
+    "chopsticks_returned",
+    "home_returned"
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; two free rigid chopsticks held purely by right-hand five-finger friction; free sushi and footed saucer lifted in mid-air by the left hand",
+  "physical_success": true,
+  "validation": {
+    "success": true,
+    "checks": {
+      "controller_completed": true,
+      "both_chopsticks_lifted_by_friction": true,
+      "chopstick_lever_articulated": true,
+      "sushi_pinched_tool_only": true,
+      "left_hand_lifted_saucer": true,
+      "midair_saucer_catch_verified": true,
+      "final_sushi_settled_in_saucer": true,
+      "saucer_returned_level": true,
+      "clean_release_and_home_return": true
+    },
+    "metrics": {
+      "frames": 1608,
+      "duration_s": 26.8,
+      "lower_chopstick_lift_m": 0.3390823006629944,
+      "upper_chopstick_lift_m": 0.3358938694000244,
+      "both_sticks_held_frames": 733,
+      "tip_gap_min_m": 0.011322204135858513,
+      "tip_gap_max_m": 0.17986447296302993,
+      "tip_gap_span_m": 0.1685422688271714,
+      "sushi_lift_m": 0.2728862166404724,
+      "bilateral_sushi_pinch_frames": 205,
+      "max_hand_sushi_force_n": 0.0,
+      "saucer_lift_m": 0.0653412938117981,
+      "max_left_saucer_force_n": 529.7091674804688,
+      "midair_catch_frames": 121,
+      "final_sushi_saucer_xy_m": 0.03035745856571182,
+      "final_sushi_above_saucer_m": 0.016821618556976326,
+      "final_sushi_motion_m": 3.7293198518067914e-05,
+      "final_saucer_z_err_m": 5.960464477539063e-08,
+      "final_saucer_tilt_deg": 0.0001441765612467442,
+      "final_hand_force_n": 0.0,
+      "home_joint_err_rad": 0.00013518333435058594
+    },
+    "errors": []
+  }
+}

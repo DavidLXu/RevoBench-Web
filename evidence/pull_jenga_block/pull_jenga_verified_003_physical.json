@@ -1,0 +1,82 @@
+{
+  "task": "pull_jenga_block",
+  "success": true,
+  "steps": 1716,
+  "phase": "final_hold",
+  "events": [
+    {
+      "event": "tactile_probe",
+      "block": "b_3_0",
+      "classification": "tight",
+      "peak_force_n": 11.88620662689209,
+      "block_disp_x_m": 1.5294270895083173e-05
+    },
+    {
+      "event": "tactile_probe",
+      "block": "b_3_1",
+      "classification": "loose",
+      "peak_force_n": 2.811030864715576,
+      "block_disp_x_m": 0.010895368890487589
+    },
+    {
+      "event": "loose_block_pushed",
+      "block": "b_3_1",
+      "protrusion_m": 0.04022217101010028
+    },
+    {
+      "event": "left_grasp_closed",
+      "block": "b_3_1",
+      "grasped": true,
+      "thumb_n": 17.468414306640625,
+      "opposing_n": 7.2523884773254395
+    }
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; 21 free dynamic rigid Jenga blocks; online tactile probing with right index fingertip to select loose block by contact resistance, bimanual push-out and left-hand pinch extraction and restacking",
+  "physical_success": false,
+  "validation": {
+    "success": false,
+    "checks": {
+      "controller_completed": true,
+      "tactile_probed_tight_block": true,
+      "tactile_discovered_loose_block": true,
+      "bimanual_left_extraction": true,
+      "stacked_on_tower_top": true,
+      "tower_remained_standing": false,
+      "clean_release_and_no_table_crash": true
+    },
+    "metrics": {
+      "frames": 1716,
+      "duration_s": 28.6,
+      "extracted_block": "b_3_1",
+      "tight_probe_peaks_n": {
+        "b_3_0": 11.88620662689209,
+        "b_3_2": 0.0
+      },
+      "max_tight_probe_force_n": 11.88620662689209,
+      "max_tight_block_disp_m": 0.0019323814758586413,
+      "loose_probe_force_n": 2.811030864715576,
+      "loose_push_force_n": 2.762195587158203,
+      "loose_to_tight_force_ratio": 0.2364952043115022,
+      "push_protrusion_m": 0.04023885379734793,
+      "left_opposing_grasp_frames": 400,
+      "max_left_thumb_force_n": 40.337406158447266,
+      "max_left_opposing_force_n": 24.3917293548584,
+      "max_extraction_x_clearance_m": 0.1656682182783129,
+      "final_extracted_z_m": 0.9695238471031189,
+      "expected_top_z_m": 0.9695,
+      "final_extracted_xy_error_m": 0.022986071670274152,
+      "final_extracted_tilt_deg": 0.01573355577339903,
+      "final_extracted_pos_range_m": 6.407499313354492e-07,
+      "max_tower_xy_drift_m": 0.01290663658363253,
+      "max_tower_z_drop_m": 3.135204315185547e-05,
+      "max_tower_tilt_deg": 10.723408308009962,
+      "final_finger_force_n": 0.0,
+      "max_hand_table_force_n": 0.0
+    },
+    "errors": [
+      "tower_remained_standing"
+    ]
+  },
+  "termination_reason": "source_finished"
+}

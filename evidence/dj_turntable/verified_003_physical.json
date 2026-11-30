@@ -1,0 +1,107 @@
+{
+  "task": "dj_turntable",
+  "steps": 1387,
+  "physical_hz": 480,
+  "planner_finished": true,
+  "pad_events": [
+    {
+      "pad": 0,
+      "label": "808 KICK",
+      "step": 803,
+      "contacts": [
+        "right_index_DIP_Link"
+      ]
+    },
+    {
+      "pad": 1,
+      "label": "CLAP/SNR",
+      "step": 831,
+      "contacts": [
+        "right_middle_DIP_Link"
+      ]
+    },
+    {
+      "pad": 2,
+      "label": "CHORD",
+      "step": 861,
+      "contacts": [
+        "right_index_DIP_Link",
+        "right_middle_DIP_Link"
+      ]
+    },
+    {
+      "pad": 3,
+      "label": "STAB FX",
+      "step": 891,
+      "contacts": [
+        "right_middle_DIP_Link"
+      ]
+    },
+    {
+      "pad": 0,
+      "label": "808 KICK",
+      "step": 921,
+      "contacts": [
+        "right_index_DIP_Link"
+      ]
+    },
+    {
+      "pad": 2,
+      "label": "CHORD",
+      "step": 953,
+      "contacts": [
+        "right_index_DIP_Link"
+      ]
+    }
+  ],
+  "tactile_target": "vinyl",
+  "physical_success": true,
+  "validation": {
+    "success": true,
+    "checks": {
+      "realistic_contact_forces": true,
+      "no_chassis_collision": true,
+      "vinyl_braked_to_stop": true,
+      "vinyl_backspin": true,
+      "vinyl_fast_forward": true,
+      "ch_fader_full_range": true,
+      "crossfader_chops": true,
+      "eq_filter_turned": true,
+      "eq_bass_turned": true,
+      "all_pads_by_intended_finger": true,
+      "simultaneous_bimanual_contact": true
+    },
+    "metrics": {
+      "vinyl_omega_min_rad_s": -5.5,
+      "vinyl_omega_max_rad_s": 5.014,
+      "left_vinyl_peak_normal_n": 131.96,
+      "right_controls_peak_normal_n": 158.0,
+      "chassis_peak_normal_n": 0.0,
+      "ch_fader_range": [
+        0.081,
+        1.0
+      ],
+      "xfader_window_range": [
+        0.171,
+        1.0
+      ],
+      "xfader_chops": 8,
+      "eq_filter_span_deg": 121.5,
+      "eq_bass_span_deg": 90.6,
+      "pad_events": 6,
+      "pads_hit": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pads_by_intended_finger": {
+        "0": true,
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "bimanual_contact_s": 3.32
+    }
+  }
+}
