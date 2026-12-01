@@ -4786,9 +4786,19 @@
         "Touch",
         "Coord"
       ],
-      "description": "pull_jenga_verified_003 完成触探、抽块和置顶，塔体稳定性超过允许偏差。",
+      "description": "stand08 连续完成双手交接、抽块、转腕和窄端竖放，松手回位后偏离竖直 0.003°。全程 28.33 秒；塔体瞬时倾斜 7.34°，超过 6° 限值。",
       "trajectory_count": 0,
       "videos": [
+        {
+          "url": "./media/pull_jenga_block--stand08.mp4",
+          "poster": "./media/pull_jenga_block--stand08.jpg",
+          "kind": "diagnostic",
+          "run_id": "stand08",
+          "label": "竖放试验 · 诊断回放",
+          "duration_s": 28.333,
+          "sampling": "original_video",
+          "notice": "竖放试验 · 诊断回放 · stand08"
+        },
         {
           "url": "./media/pull_jenga_block--pull_jenga_verified_003.mp4",
           "poster": "./media/pull_jenga_block--pull_jenga_verified_003.jpg",
@@ -4802,6 +4812,10 @@
       ],
       "video_pending_reason": "",
       "reports": [
+        {
+          "label": "stand08 物理报告",
+          "url": "./evidence/pull_jenga_block/stand08_physical.json"
+        },
         {
           "label": "pull_jenga_verified_003 物理报告",
           "url": "./evidence/pull_jenga_block/pull_jenga_verified_003_physical.json"
