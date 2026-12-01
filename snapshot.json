@@ -4786,9 +4786,19 @@
         "Touch",
         "Coord"
       ],
-      "description": "stand09 用仿人掌姿 IK 和连续样条完成交接、抬升转腕和窄端竖放。28.2 秒原速双机位录像通过 7 项物理检查。松手回位后竖直偏差最大 0.04°，其余塔块全程最大倾斜 5.05°。全模态数据与动作观感待复核。",
+      "description": "右手试探采用肘部向外、向下的冗余 IK 与样条进场。试探及推出阶段，实测右肘相对手腕的最大高度由 28.2 cm 降至 6.8 cm。左手抽出木块并以短端竖立，物理检查 7/7 通过。",
       "trajectory_count": 0,
       "videos": [
+        {
+          "url": "./media/pull_jenga_block--elbow11.mp4",
+          "poster": "./media/pull_jenga_block--elbow11.jpg",
+          "kind": "development",
+          "run_id": "elbow11",
+          "label": "修正右肘 · 触觉试探、左手抽块及短端竖放",
+          "duration_s": 26.817,
+          "sampling": "original_video",
+          "notice": "修正右肘 · 触觉试探、左手抽块及短端竖放 · elbow11"
+        },
         {
           "url": "./media/pull_jenga_block--stand09.mp4",
           "poster": "./media/pull_jenga_block--stand09.jpg",
@@ -4822,6 +4832,14 @@
       ],
       "video_pending_reason": "",
       "reports": [
+        {
+          "label": "elbow11 物理报告",
+          "url": "./evidence/pull_jenga_block/elbow11_physical.json"
+        },
+        {
+          "label": "elbow11 双臂实测肘位对比",
+          "url": "./evidence/pull_jenga_block/elbow11_elbow.json"
+        },
         {
           "label": "stand09 物理报告",
           "url": "./evidence/pull_jenga_block/stand09_physical.json"

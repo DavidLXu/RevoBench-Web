@@ -1,0 +1,105 @@
+{
+  "run_id": "elbow11",
+  "reference_run_id": "stand09",
+  "source": "Measured joint positions at 60 Hz, pinned robot forward kinematics. Project elbow Link4 onto shoulder Link1 to wrist Link5 line; positive is vertically above projection.",
+  "previous": {
+    "whole_episode": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": 0.93,
+        "max_elbow_minus_wrist_cm": 28.18,
+        "max_elbow_above_shoulder_wrist_line_cm": 12.78
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -18.49,
+        "max_elbow_minus_wrist_cm": 3.19,
+        "max_elbow_above_shoulder_wrist_line_cm": -13.01
+      }
+    },
+    "approach": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": 0.93,
+        "max_elbow_minus_wrist_cm": 28.05,
+        "max_elbow_above_shoulder_wrist_line_cm": 12.72
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -28.75,
+        "max_elbow_minus_wrist_cm": 1.83,
+        "max_elbow_above_shoulder_wrist_line_cm": -14.78
+      }
+    },
+    "probing": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": -0.83,
+        "max_elbow_minus_wrist_cm": 28.18,
+        "max_elbow_above_shoulder_wrist_line_cm": 12.78
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -28.75,
+        "max_elbow_minus_wrist_cm": 1.83,
+        "max_elbow_above_shoulder_wrist_line_cm": -14.78
+      }
+    },
+    "handoff": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": 0.6,
+        "max_elbow_minus_wrist_cm": 26.04,
+        "max_elbow_above_shoulder_wrist_line_cm": 11.79
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -26.71,
+        "max_elbow_minus_wrist_cm": 2.47,
+        "max_elbow_above_shoulder_wrist_line_cm": -13.78
+      }
+    }
+  },
+  "current": {
+    "whole_episode": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": -11.39,
+        "max_elbow_minus_wrist_cm": 13.18,
+        "max_elbow_above_shoulder_wrist_line_cm": 0.22
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -17.3,
+        "max_elbow_minus_wrist_cm": 3.16,
+        "max_elbow_above_shoulder_wrist_line_cm": -13.04
+      }
+    },
+    "approach": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": -11.39,
+        "max_elbow_minus_wrist_cm": 13.18,
+        "max_elbow_above_shoulder_wrist_line_cm": 0.22
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -28.75,
+        "max_elbow_minus_wrist_cm": 1.83,
+        "max_elbow_above_shoulder_wrist_line_cm": -14.78
+      }
+    },
+    "probing": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": -22.18,
+        "max_elbow_minus_wrist_cm": 6.76,
+        "max_elbow_above_shoulder_wrist_line_cm": -8.58
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -28.75,
+        "max_elbow_minus_wrist_cm": 1.83,
+        "max_elbow_above_shoulder_wrist_line_cm": -14.78
+      }
+    },
+    "handoff": {
+      "right": {
+        "max_elbow_minus_shoulder_cm": -11.58,
+        "max_elbow_minus_wrist_cm": 13.11,
+        "max_elbow_above_shoulder_wrist_line_cm": 0.11
+      },
+      "left": {
+        "max_elbow_minus_shoulder_cm": -26.67,
+        "max_elbow_minus_wrist_cm": 2.5,
+        "max_elbow_above_shoulder_wrist_line_cm": -13.75
+      }
+    }
+  }
+}
