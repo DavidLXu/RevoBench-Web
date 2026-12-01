@@ -1,0 +1,186 @@
+{
+  "task": "pull_jenga_block",
+  "success": true,
+  "steps": 1692,
+  "phase": "final_hold",
+  "events": [
+    {
+      "event": "tactile_probe",
+      "block": "b_3_0",
+      "classification": "tight",
+      "peak_force_n": 19.603103637695312,
+      "block_disp_x_m": 0.0001301375878020039
+    },
+    {
+      "event": "tactile_probe",
+      "block": "b_3_1",
+      "classification": "loose",
+      "peak_force_n": 2.662585973739624,
+      "block_disp_x_m": 0.010425558306451421
+    },
+    {
+      "event": "loose_block_pushed",
+      "block": "b_3_1",
+      "protrusion_m": 0.0330443968923646
+    },
+    {
+      "event": "left_grasp_closed",
+      "block": "b_3_1",
+      "grasped": true,
+      "thumb_n": 14.046257972717285,
+      "opposing_n": 7.277132987976074
+    },
+    {
+      "event": "palm_spline",
+      "phase": "left_extract",
+      "frames": 87,
+      "control_hz": 60,
+      "stops": {
+        "left": [
+          87
+        ]
+      },
+      "checked_interarm_frames": 87,
+      "max_speed_rad_s": 0.25273561477661133,
+      "max_accel_rad_s2": 0.5578994750976562,
+      "max_joint_travel_rad": 0.19578051567077637,
+      "tracking": {
+        "left": {
+          "max_position_error_m": 1.1129149991777158e-05,
+          "max_angle_error_deg": 0.001799688612035189
+        }
+      }
+    },
+    {
+      "event": "palm_spline",
+      "phase": "lift_turn_and_carry",
+      "frames": 288,
+      "control_hz": 60,
+      "stops": {
+        "left": [
+          288
+        ]
+      },
+      "checked_interarm_frames": 288,
+      "max_speed_rad_s": 0.629117488861084,
+      "max_accel_rad_s2": 11.64003610610962,
+      "max_joint_travel_rad": 0.8243349492549896,
+      "tracking": {
+        "left": {
+          "max_position_error_m": 5.676226236890116e-05,
+          "max_angle_error_deg": 0.03353609439545393
+        }
+      }
+    },
+    {
+      "event": "palm_spline",
+      "phase": "seat_on_end",
+      "frames": 51,
+      "control_hz": 60,
+      "stops": {
+        "left": [
+          51
+        ]
+      },
+      "checked_interarm_frames": 51,
+      "max_speed_rad_s": 0.2958834171295166,
+      "max_accel_rad_s2": 1.0750293731689453,
+      "max_joint_travel_rad": 0.1342368721961975,
+      "tracking": {
+        "left": {
+          "max_position_error_m": 2.0777339628929614e-06,
+          "max_angle_error_deg": 0.0015731463618861097
+        }
+      }
+    },
+    {
+      "event": "palm_spline",
+      "phase": "seat_on_end",
+      "frames": 51,
+      "control_hz": 60,
+      "stops": {
+        "left": [
+          51
+        ]
+      },
+      "checked_interarm_frames": 51,
+      "max_speed_rad_s": 0.011844635009765625,
+      "max_accel_rad_s2": 0.04334449768066406,
+      "max_joint_travel_rad": 0.005388379096984863,
+      "tracking": {
+        "left": {
+          "max_position_error_m": 3.467808323263681e-07,
+          "max_angle_error_deg": 0.0001900798522761925
+        }
+      }
+    },
+    {
+      "event": "palm_spline",
+      "phase": "return_home",
+      "frames": 174,
+      "control_hz": 60,
+      "stops": {
+        "left": [
+          174
+        ]
+      },
+      "checked_interarm_frames": 174,
+      "max_speed_rad_s": 1.0981285572052002,
+      "max_accel_rad_s2": 1.6901135444641113,
+      "max_joint_travel_rad": 1.0654452154412866,
+      "tracking": {
+        "left": {
+          "max_position_error_m": 4.090984987100102e-05,
+          "max_angle_error_deg": 0.027648616573585767
+        }
+      }
+    }
+  ],
+  "record_fps": 60,
+  "actuation": "56 absolute joint positions; fixed shared gains; 21 free dynamic rigid Jenga blocks; online tactile probing with right index fingertip to select loose block by contact resistance, bimanual push-out and left-hand pinch extraction and restacking",
+  "physical_success": true,
+  "validation": {
+    "success": true,
+    "checks": {
+      "controller_completed": true,
+      "tactile_probed_tight_block": true,
+      "tactile_discovered_loose_block": true,
+      "bimanual_left_extraction": true,
+      "stacked_on_tower_top": true,
+      "tower_remained_standing": true,
+      "clean_release_and_no_table_crash": true
+    },
+    "metrics": {
+      "frames": 1692,
+      "duration_s": 28.2,
+      "extracted_block": "b_3_1",
+      "tight_probe_peaks_n": {
+        "b_3_0": 19.603103637695312,
+        "b_3_2": 0.0
+      },
+      "max_tight_probe_force_n": 19.603103637695312,
+      "max_tight_block_disp_m": 0.0037807809814122493,
+      "loose_probe_force_n": 2.662585973739624,
+      "loose_push_force_n": 2.4164650440216064,
+      "loose_to_tight_force_ratio": 0.13582471546085534,
+      "push_protrusion_m": 0.03306678707900801,
+      "left_opposing_grasp_frames": 531,
+      "max_left_thumb_force_n": 16.71729278564453,
+      "max_left_opposing_force_n": 14.94873046875,
+      "max_extraction_x_clearance_m": 0.16592575504722618,
+      "final_extracted_z_m": 1.0220414860643874,
+      "expected_top_z_m": 0.9695,
+      "max_settled_end_height_error_m": 4.1818299061024966e-05,
+      "placement": "upright_on_short_end",
+      "final_extracted_xy_error_m": 0.01598469492047638,
+      "final_extracted_tilt_deg": 0.040161906621804654,
+      "final_extracted_pos_range_m": 3.361701965332031e-05,
+      "max_tower_xy_drift_m": 0.010780319147027555,
+      "max_tower_z_drop_m": 2.300739288330078e-05,
+      "max_tower_tilt_deg": 5.047652922675402,
+      "final_finger_force_n": 0.0,
+      "max_hand_table_force_n": 0.0
+    },
+    "errors": []
+  }
+}

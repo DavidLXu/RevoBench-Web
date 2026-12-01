@@ -4786,9 +4786,19 @@
         "Touch",
         "Coord"
       ],
-      "description": "stand08 连续完成双手交接、抽块、转腕和窄端竖放，松手回位后偏离竖直 0.003°。全程 28.33 秒；塔体瞬时倾斜 7.34°，超过 6° 限值。",
+      "description": "stand09 用仿人掌姿 IK 和连续样条完成交接、抬升转腕和窄端竖放。28.2 秒原速双机位录像通过 7 项物理检查。松手回位后竖直偏差最大 0.04°，其余塔块全程最大倾斜 5.05°。全模态数据与动作观感待复核。",
       "trajectory_count": 0,
       "videos": [
+        {
+          "url": "./media/pull_jenga_block--stand09.mp4",
+          "poster": "./media/pull_jenga_block--stand09.jpg",
+          "kind": "development",
+          "run_id": "stand09",
+          "label": "仿人 IK · 竖放物理回放",
+          "duration_s": 28.2,
+          "sampling": "original_video",
+          "notice": "仿人 IK · 竖放物理回放 · stand09"
+        },
         {
           "url": "./media/pull_jenga_block--stand08.mp4",
           "poster": "./media/pull_jenga_block--stand08.jpg",
@@ -4812,6 +4822,10 @@
       ],
       "video_pending_reason": "",
       "reports": [
+        {
+          "label": "stand09 物理报告",
+          "url": "./evidence/pull_jenga_block/stand09_physical.json"
+        },
         {
           "label": "stand08 物理报告",
           "url": "./evidence/pull_jenga_block/stand08_physical.json"
